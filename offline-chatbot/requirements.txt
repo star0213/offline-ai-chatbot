@@ -1,0 +1,23 @@
+# Core
+fastapi>=0.116.0
+uvicorn[standard]>=0.35.0
+pydantic>=2.11.0
+pydantic-settings>=2.8.0
+
+# LLM & LangChain
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-ollama>=0.2.0
+
+# Database
+sqlalchemy>=2.0.0
+
+# UI
+gradio>=5.0.0
+
+# Async HTTP
+httpx>=0.28.0
+
+# Utilities
+python-dotenv>=1.0.0
+uuid7>=0.1.0
